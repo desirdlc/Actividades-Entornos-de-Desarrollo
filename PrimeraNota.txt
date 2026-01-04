@@ -1,3 +1,3 @@
 Esta es la primera nota de mi proyecto
 
-Modifico esta línea en rama 'master' para crear un conflicto
+Modifico esta línea en rama 'master' para crear un conflicto La misma modificación pero en 'rama2'La misma modificación pero en 'rama2'
